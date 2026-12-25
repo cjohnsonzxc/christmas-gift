@@ -1,4 +1,4 @@
-// Edit these values before publishing. Keep the gift card and its code in the separate email.
+// Edit these values before publishing. Keep the gift card and its code in the separate email..
 window.gift = {
   recipient: "Eric",
   sender: "Clayton",
