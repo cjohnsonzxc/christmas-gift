@@ -1,8 +1,8 @@
 // Edit these values before publishing. Keep the gift card and its code in the separate email.
 window.gift = {
-  recipient: "Alex",
+  recipient: "Eric",
   sender: "Clayton",
-  note: "I hope you find a slow morning over the holidays to order something good, put your phone away, and enjoy a little time for yourself. Thinking of you and wishing you a very merry Christmas!",
+  note: "I hope you have a great Dutch Christmas! Here's a gift card for a Signature Head Spa. Oooooo, ahhhhhh! I hope it's suuuuuper relaxing, but please try to remember some of the techniques so you can try them on me next time I see you.",
   image: "./gift-photo.jpg",
   imageAlt: "Japanese Head Spa logo",
   wrappingImage: "./wrapping-feet.jpg",
